@@ -33,7 +33,7 @@ AFK areas can use native cuboid regions or optional WorldGuard regions.
 | --- | --- |
 | Paper | 1.21.4 or newer |
 | Java | Java 21 or newer |
-| VertexCore | v1.1.0 |
+| VertexCore | 1.1.0 or newer |
 
 ### Optional integrations
 
