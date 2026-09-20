@@ -70,7 +70,7 @@ After creating your first AFK area, you can configure rewards, displays and opti
 
 - [[Commands & Permissions]] — Complete command and permission reference
 - [[Rewards]] — Reward pools, schedules, weights, commands and messages
-- [[Anti-Abuse & Households]] — IP reward limits and household grouping
+- [[Anti‐Abuse & Households]] — IP reward limits and household grouping
 - [[Bossbar & Actionbar]] — AFK area display configuration
 - [[Statistics]] — Persistent player AFK statistics
 
