@@ -22,6 +22,7 @@ Both player permissions are granted by default.
 | `/afkarea create <id> worldguard <region>` | Create a WorldGuard-backed area | `afkarea.admin.create` | Yes |
 | `/afkarea redefine <id>` | Replace a cuboid region with the current selection | `afkarea.admin.redefine` | Yes |
 | `/afkarea setregion <id> <region>` | Change a WorldGuard-backed area's region | `afkarea.admin.setregion` | Yes |
+| `/afkarea includechildren <id> <yes/no>` | Include or exclude WorldGuard child regions | `afkarea.admin.includechildren` | No |
 | `/afkarea rename <id> <name>` | Change display name | `afkarea.admin.rename` | No |
 | `/afkarea delete <id>` | Delete an area | `afkarea.admin.delete` | No |
 | `/afkarea setteleport <id>` | Save current location as teleport destination | `afkarea.admin.setteleport` | Yes |
@@ -115,6 +116,7 @@ Commands:
 | `afkarea.admin.list` | List areas |
 | `afkarea.admin.info` | Inspect areas |
 | `afkarea.admin.setregion` | Change WorldGuard regions |
+| `afkarea.admin.includechildren` | Configure WorldGuard child-region handling |
 | `afkarea.admin.setpriority` | Change area priority |
 | `afkarea.admin.status` | Inspect runtime AFK status |
 | `afkarea.admin.stats` | Inspect persistent statistics |
