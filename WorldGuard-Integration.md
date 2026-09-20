@@ -51,6 +51,34 @@ The teleport location may be inside or outside the WorldGuard region and may be 
 
 The replacement region is resolved in the world where the command is executed.
 
+## Including child regions
+
+A WorldGuard-backed AFK area can optionally include child and descendant regions of its configured root region.
+
+Enable child-region handling with:
+
+```text
+/afkarea includechildren <area> yes
+```
+
+Disable it again with:
+
+```text
+/afkarea includechildren <area> no
+```
+
+When enabled, players inside WorldGuard child or descendant regions are treated as being inside the same AFK area.
+
+The configured WorldGuard region acts as the root region. Child relationships themselves are managed through WorldGuard.
+
+You can verify the current setting with:
+
+```text
+/afkarea info <area>
+```
+
+The region information shows whether child regions are included.
+
 ## Region lookup
 
 AFK Area stores both the world name and WorldGuard region ID.
