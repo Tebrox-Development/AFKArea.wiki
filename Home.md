@@ -32,7 +32,7 @@ AFK areas can use native cuboid regions or optional WorldGuard regions.
 | Requirement | Details |
 | --- | --- |
 | Paper | 1.21.4 or newer |
-| Java | Java 21 or newer |
+| Java | Java 21 or newer; use the version required by your Paper build |
 | VertexCore | 1.1.0 or newer |
 
 ### Optional integrations
@@ -49,10 +49,10 @@ AFK Area is designed for Paper servers and does not currently support Spigot.
 
 New installations should start here:
 
-1. [[01 - Installation]]
-2. [[02 - Configuration]]
-3. [[03 - AFK Areas]]
-4. [[04 - AFK Handling]]
+1. [[Installation]]
+2. [[Configuration]]
+3. [[AFK Areas]]
+4. [[AFK Handling]]
 
 After creating your first AFK area, you can configure rewards, displays and optional integrations as needed.
 
@@ -60,28 +60,28 @@ After creating your first AFK area, you can configure rewards, displays and opti
 
 ### Setup and AFK areas
 
-- [[01 - Installation]] — Install AFK Area and its dependencies
-- [[02 - Configuration]] — Main configuration options
-- [[03 - AFK Areas]] — Create and manage AFK areas
-- [[04 - AFK Handling]] — Automatic AFK detection, manual AFK and teleport behavior
-- [[05 - WorldGuard Integration]] — Use WorldGuard regions instead of native cuboids
+- [[Installation]] — Install AFK Area and its dependencies
+- [[Configuration]] — Main configuration options
+- [[AFK Areas]] — Create and manage AFK areas
+- [[AFK Handling]] — Automatic AFK detection, manual AFK and teleport behavior
+- [[WorldGuard Integration]] — Use WorldGuard regions instead of native cuboids
 
 ### Administration
 
-- [[06 - Commands & Permissions]] — Complete command and permission reference
-- [[07 - Rewards]] — Reward pools, schedules, weights, commands and messages
-- [[08 - Anti-Abuse & Households]] — IP reward limits and household grouping
-- [[10 - Bossbar & Actionbar]] — AFK area display configuration
-- [[11 - Statistics]] — Persistent player AFK statistics
+- [[Commands & Permissions]] — Complete command and permission reference
+- [[Rewards]] — Reward pools, schedules, weights, commands and messages
+- [[Anti-Abuse & Households]] — IP reward limits and household grouping
+- [[Bossbar & Actionbar]] — AFK area display configuration
+- [[Statistics]] — Persistent player AFK statistics
 
 ### Integrations and storage
 
-- [[09 - PlaceholderAPI & TAB]] — Available placeholders and TAB integration
-- [[12 - Database & Storage]] — JSON, H2 and MySQL/MariaDB persistence
+- [[PlaceholderAPI & TAB]] — Available placeholders and TAB integration
+- [[Database & Storage]] — JSON, H2 and MySQL/MariaDB persistence
 
 ### Help
 
-- [[13 - Troubleshooting]] — Common problems and diagnostic information
+- [[Troubleshooting]] — Common problems and diagnostic information
 
 ## Basic workflow
 
