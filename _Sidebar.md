@@ -12,7 +12,7 @@
 **Administration**
 - [[Commands & Permissions]]
 - [[Rewards]]
-- [[Anti-Abuse & Households]]
+- [[Anti‐Abuse & Households]]
 - [[Bossbar & Actionbar]]
 - [[Statistics]]
 
